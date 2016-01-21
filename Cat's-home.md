@@ -1,3 +1,3 @@
 ## A cat lives here!
 
-(Go home)(Home)
+[Go home](Home)
