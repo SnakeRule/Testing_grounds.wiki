@@ -4,7 +4,7 @@
 * [Go to dog's home from here](Dog's home)
 
 | Creature | Name | Weight | Height |
-|:---:||:---:||:---:||:---:|
+|:---:|:---:|:---:|:---:|
 |   Cat    | Piitu| 7kg  | 50cm |
 
 
